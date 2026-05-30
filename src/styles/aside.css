@@ -1,0 +1,65 @@
+@import 'tailwindcss';
+.aside {
+  padding: 1rem;
+  background: rgba(31, 41, 55, 0.5);
+  backdrop-filter: blur(10px);
+  border-right: 1px solid rgba(229, 231, 235, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.aside__ul {
+  display: flex;
+  flex-direction: column;
+
+  gap: 0.5rem;
+  list-style: none;
+  align-items: center;
+}
+.aside__ul.open {
+  grid-template-columns: repeat(6, 1fr);
+  display: grid;
+}
+
+.aside__li {
+  list-style: none;
+}
+.aside__ul.open .aside__li {
+  grid-column: span 5;
+  align-self: center;
+}
+.aside__li--toggle {
+}
+.aside__ul.open .aside__li--toggle {
+  grid-row: 1;
+  grid-column: 6;
+  align-self: center;
+}
+
+.aside__link {
+  padding: 0.75rem 1rem;
+  color: #d1d5db;
+  text-decoration: none;
+  border-radius: 0.5rem;
+  transition: all 0.3s ease;
+  font-size: 17px;
+  font-weight: 500;
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.aside__link:hover {
+  color: #60a5fa;
+  background-color: rgba(96, 165, 250, 0.1);
+  padding-left: 1.25rem;
+}
+
+.aside__link.active {
+  color: #fff;
+  background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+  font-weight: 600;
+}

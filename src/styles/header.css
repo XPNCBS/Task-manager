@@ -1,0 +1,59 @@
+@import 'tailwindcss';
+.header {
+  width: 100%;
+  padding: 1.25rem 2rem;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  background: rgba(31, 41, 55, 0.4);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(229, 231, 235, 0.1);
+}
+
+.header__title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #f3f4f6;
+  margin: 0;
+}
+
+.header__input {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  background: rgba(55, 65, 81, 0.5);
+  border: 1px solid rgba(229, 231, 235, 0.15);
+  border-radius: 0.625rem;
+  width: 200px;
+  transition: all 0.3s ease;
+  color: #9ca3af;
+}
+
+.header__input:hover,
+.header__input:focus-within {
+  width: 320px;
+  background: rgba(55, 65, 81, 0.7);
+  border-color: rgba(59, 130, 246, 0.5);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.header__input input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #e5e7eb;
+  font-size: 14px;
+}
+
+.header__input input::placeholder {
+  color: #6b7280;
+}
+
+.header__input svg {
+  width: 18px;
+  height: 18px;
+  color: #9ca3af;
+  flex-shrink: 0;
+}

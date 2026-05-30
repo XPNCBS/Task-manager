@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+.backgrounds-container {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  margin-top: 10px;
+}
+.background-image {
+  display: block;
+
+  width: 120px;
+  height: 120px;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  object-fit: cover;
+  object-position: center;
+}
+.background-image:hover {
+  transform: scale(1.05);
+}
+.add-background-button {
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}

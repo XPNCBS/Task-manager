@@ -1,0 +1,16 @@
+/* Global & Components Styles */
+@import 'tailwindcss';
+@import './styles/globals.css';
+@import './styles/layout.css';
+@import './styles/aside.css';
+@import './styles/header.css';
+@import './styles/messenger.css';
+@import './styles/profile.css';
+@import './styles/companies.css';
+@import './styles/backgrounds.css';
+@import './styles/help.css';
+@import './styles/companyCard.css';
+@import './styles/auth.css';
+@import './styles/modals/backgroundLishModal.css';
+@import './styles/modals/backgroundsColorsModal.css';
+@import './styles/interfaceSetting.css';

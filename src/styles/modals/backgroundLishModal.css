@@ -1,0 +1,130 @@
+@import 'tailwindcss';
+.modal-wrap {
+}
+.modal-overlay {
+  background-color: rgba(0, 0, 0, 0.6);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem;
+  z-index: 1000;
+}
+.modal-content {
+  position: relative;
+  width: max-content;
+  z-index: 1001;
+}
+.backgrounds-list-modal-overlay {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem;
+  z-index: 1001;
+}
+
+.backgrounds-list-modal-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #f3f4f6;
+  margin: 0;
+}
+
+.backgrounds-list-modal-search-container {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+  max-width: 600px;
+}
+
+.backgrounds-list-modal-search-label {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  border: 1px solid rgba(229, 231, 235, 0.2);
+  border-radius: 0.5rem;
+  background: rgba(55, 65, 81, 0.5);
+}
+
+.backgrounds-list-modal-search-label input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #e5e7eb;
+  font-size: 0.95rem;
+}
+
+.backgrounds-list-modal-search-label input::placeholder {
+  color: #6b7280;
+}
+
+.backgrounds-list-modal-search-button {
+  padding: 0.75rem 1.5rem;
+  background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);
+  color: #fff;
+  border: none;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.backgrounds-list-modal-search-button:hover {
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4);
+}
+
+.backgrounds-list-modal-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 900px;
+  max-height: 500px;
+  overflow-y: auto;
+  list-style: none;
+  padding: 1rem;
+}
+
+.backgrounds-list-modal-list li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  cursor: pointer;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  background: rgba(31, 41, 55, 0.4);
+  border: 1px solid rgba(229, 231, 235, 0.1);
+  transition: 0.3s;
+}
+
+.backgrounds-list-modal-list li:hover {
+  background: rgba(31, 41, 55, 0.8);
+  border-color: rgba(59, 130, 246, 0.5);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.2);
+}
+
+.backgrounds-list-modal-list img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 0.375rem;
+}
+
+.backgrounds-list-modal-list p {
+  margin: 0;
+  color: #d1d5db;
+  font-size: 0.95rem;
+  text-align: center;
+}

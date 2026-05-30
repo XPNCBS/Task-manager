@@ -1,0 +1,193 @@
+@import 'tailwindcss';
+.interfaceSetting {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 28px;
+
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  border: 1px solid rgba(229, 231, 235, 0.1);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.interfaceSetting_title {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0;
+  padding-bottom: 16px;
+  border-bottom: 2px solid rgba(59, 130, 246, 0.3);
+  color: #f3f4f6;
+}
+
+.interfaceSetting_change {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.interfaceSetting_change-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #d1d5db;
+  margin: 0;
+}
+
+.interfaceSetting_change-list {
+  display: flex;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex-wrap: wrap;
+}
+
+.interfaceSetting_change-item {
+  display: flex;
+}
+
+.interfaceSetting_change-item-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  background: rgba(55, 65, 81, 0.5);
+  border: 2px solid rgba(229, 231, 235, 0.15);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  color: #e5e7eb;
+}
+
+.interfaceSetting_change-item-button:hover {
+  border-color: rgba(59, 130, 246, 0.5);
+  background: rgba(59, 130, 246, 0.15);
+  color: #60a5fa;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.25);
+  transform: translateY(-2px);
+}
+
+.interfaceSetting_change-item-button:active {
+  transform: translateY(0);
+}
+
+.interfaceSetting_change-item-button:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+.interfaceSetting_settings {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.interfaceSetting_settings-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 18px;
+  background: rgba(55, 65, 81, 0.3);
+  border-radius: 8px;
+  border: 1px solid rgba(229, 231, 235, 0.1);
+  transition: all 0.3s ease;
+}
+
+.interfaceSetting_settings-item:hover {
+  border-color: rgba(59, 130, 246, 0.3);
+  background: rgba(59, 130, 246, 0.1);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.15);
+}
+
+.interfaceSetting_settings-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #d1d5db;
+  margin: 0;
+}
+
+.interfaceSetting_settings-select {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  padding: 8px 12px;
+  border: 1px solid rgba(229, 231, 235, 0.15);
+  border-radius: 6px;
+  font-size: 13px;
+  background: rgba(55, 65, 81, 0.5);
+  color: #e5e7eb;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.interfaceSetting_settings-select:hover {
+  border-color: rgba(59, 130, 246, 0.5);
+  background: rgba(59, 130, 246, 0.1);
+}
+
+.interfaceSetting_settings-select:focus {
+  outline: none;
+  border-color: rgba(59, 130, 246, 0.5);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+.interfaceSetting_settings-select option {
+  background: #1f2937;
+  color: #e5e7eb;
+}
+
+.interfaceSetting_settings-toggle {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  accent-color: #60a5fa;
+  transition: all 0.3s ease;
+}
+
+.interfaceSetting_settings-toggle:hover {
+  transform: scale(1.1);
+  filter: drop-shadow(0 0 4px rgba(96, 165, 250, 0.5));
+}
+
+.interfaceSetting_settings-toggle:focus {
+  outline: 2px solid rgba(59, 130, 246, 0.5);
+  outline-offset: 2px;
+}
+
+@media (max-width: 768px) {
+  .interfaceSetting {
+    padding: 20px;
+    gap: 18px;
+  }
+
+  .interfaceSetting_title {
+    font-size: 20px;
+  }
+
+  .interfaceSetting_change-list {
+    gap: 8px;
+  }
+
+  .interfaceSetting_settings-item {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+    padding: 14px 16px;
+  }
+  .interfaceSetting_background-button {
+    @apply flex gap-2 items-center hover:underline p-2;
+  }
+}
+.interfaceSetting_background {
+}
+.interfaceSetting_background-title {
+}
+.interfaceSetting_background-link {
+  @apply flex gap-2 items-center hover:underline;
+  color: #60a5fa;
+}

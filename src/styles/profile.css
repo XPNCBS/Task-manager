@@ -1,0 +1,113 @@
+/* Profile Styles */
+@import 'tailwindcss';
+
+
+
+
+
+
+.avatar__photo {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 1.5rem;
+  background: rgba(55, 65, 81, 0.3);
+  border-radius: 0.75rem;
+}
+
+.av__img {
+  width: 80px;
+  height: 80px;
+  border-radius: 0.5rem;
+  object-fit: cover;
+}
+
+.profile__photo .flex {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.img-action {
+  color: #60a5fa;
+  text-decoration: none;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.img-action:hover {
+  color: #93c5fd;
+  text-decoration: underline;
+}
+
+.profile__setting-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.profile__setting-change {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: rgba(55, 65, 81, 0.3);
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: #e5e7eb;
+  font-weight: 500;
+}
+
+.profile__setting-change:hover {
+  background: rgba(96, 165, 250, 0.1);
+  border-left: 3px solid #3b82f6;
+  padding-left: calc(1rem - 3px);
+}
+
+.profile__setting-change svg {
+  color: #60a5fa;
+}
+
+.profile input {
+  background: rgba(55, 65, 81, 0.4);
+  border: 1px solid rgba(229, 231, 235, 0.15);
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+  color: #e5e7eb;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.profile input::placeholder {
+  color: #6b7280;
+}
+
+/* user name field styling */
+.profile__name {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+  /* allow the input to stretch to fill its parent */
+}
+.profile__name input {
+  width: 100%;
+}
+
+.profile__label {
+  font-size: 0.875rem;
+  color: #9ca3af;
+  font-weight: 500;
+}
+
+.profile input:hover,
+.profile input:focus {
+  outline: none;
+  background: rgba(55, 65, 81, 0.6);
+  border-color: rgba(96, 165, 250, 0.3);
+  box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.1);
+}
